@@ -68,7 +68,7 @@ function MusicPlayer() {
         ref={iframeRef}
         title="SoundCloud music player"
         src="https://w.soundcloud.com/player/?url=https%3A%2F%2Fsoundcloud.com%2Frexorangecounty%2Fhannah-montana&auto_play=false&hide_related=true&show_comments=false&show_artwork=false&show_user=false&show_reposts=false&show_teaser=false&visual=false"
-        allow="autoplay"
+        allow="autoplay; encrypted-media"
         aria-hidden="true"
         tabIndex={-1}
         className="pointer-events-none fixed -left-[9999px] h-px w-px opacity-0"
